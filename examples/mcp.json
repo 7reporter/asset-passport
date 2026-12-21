@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "asset-passport": {
+      "command": "/absolute/path/to/venv/bin/python",
+      "args": ["-m", "asset_passport.mcp", "--root", "/absolute/path/to/assets"]
+    }
+  }
+}
